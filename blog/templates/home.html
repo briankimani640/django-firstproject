@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<head>
+    <title>Home : Blog</title>
+</head>
+<body>
+    <h4>Mini Blogs : Python</h4>
+    {% for post in posts %}
+        <h5>{{post.title}}</h5>
+        <blockquote>{{ post.body}}</blockquote>
+        <hr>
+    {% endfor %}
+</body>
+</html>
